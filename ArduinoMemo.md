@@ -2,7 +2,7 @@ ArduinoUNOのメモ
 
 ## ArduinoUNO Serialの転送速度ベンチマーク
 
-データ転送に用いるSerialの転送速度を調査。調査したコードは「benchmarkSerial」を参照。
+データ転送に用いるSerialの転送速度を調査。調査したコードは「ArduinoSerialBench.ino」を参照。
 
 1度に8バイト～32バイトを送るのがよさそうな結果。
 
